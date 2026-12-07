@@ -59,6 +59,12 @@
   color: var(--primary);
 }
 
+.brand-logo {
+  width: 38px;
+  height: 38px;
+  object-fit: contain;
+}
+
 @media (max-width: 600px) {
   .navbar-container {
     padding: 0 18px;

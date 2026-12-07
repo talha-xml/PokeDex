@@ -7,11 +7,12 @@ function Navbar() {
     <header className="navbar">
       <div className="navbar-container">
         <Link to="/" className="navbar-brand">
-          <span className="brand-icon">P</span>
+          <img src="/pokdexlogo.png" alt="PokeDex Logo" className="brand-logo" />
           <span>
             Poke<span className="brand-highlight">Dex</span>
           </span>
         </Link>
+
         <nav className="navbar-links">
           <NavLink to="/" end>
             Explore
